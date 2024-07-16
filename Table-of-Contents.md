@@ -1,0 +1,9 @@
+**Dealing With Pyrrhic Data Types**
+1. unsigned TB_RESULTS
+2. uint16_t PyrrhicMoves
+
+**Tablebase Probing Functions**
+1. tb_probe_wdl
+2. tb_probe_root
+3. tb_probe_root_dtz
+4. tb_probe_root_wdl
