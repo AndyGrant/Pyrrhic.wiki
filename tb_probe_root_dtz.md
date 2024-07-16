@@ -6,7 +6,7 @@ int tb_probe_root_dtz(
     uint64_t knights,  uint64_t pawns,
     unsigned rule50,   unsigned ep,
     bool     turn,     bool hasRepeated,
-    bool useRule50,    struct TbRootMoves *results);
+    struct TbRootMoves *results);
 ```
 
 Calling Conditions:
@@ -19,7 +19,6 @@ Non-trivial Parameters:
 - `ep` is the Enpassant Square, as described in a typical FEN. If there is no square, the value must be 0
 - `turn` must either be PYRRHIC_WHITE, or PYRRHIC_BLACK. Those constants may differ from your own engine
 - `hasRepeated` indicates whether the position has occurred before in the current game
-- `useRule50` allows you to disable the 50-move rule
 - `results` a pointer to some `TbRootMoves` struct
 
 Return Value:
