@@ -1,5 +1,5 @@
 **Dealing With Pyrrhic Data Types**
-1. `unsigned` TB_RESULTS
+1. `unsigned` [TB_RESULTS](https://github.com/AndyGrant/Pyrrhic/wiki/TB_RESULTS)
 2. `uint16_t` PyrrhicMoves
 
 **Tablebase Probing Functions**
