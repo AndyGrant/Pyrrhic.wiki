@@ -1,6 +1,6 @@
 **Dealing With Pyrrhic Data Types**
-1. unsigned TB_RESULTS
-2. uint16_t PyrrhicMoves
+1. `unsigned` TB_RESULTS
+2. `uint16_t` PyrrhicMoves
 
 **Tablebase Probing Functions**
 1. [tb_probe_wdl](https://github.com/AndyGrant/Pyrrhic/wiki/tb_probe_wdl)
