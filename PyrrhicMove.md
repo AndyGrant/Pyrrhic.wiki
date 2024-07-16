@@ -1,4 +1,4 @@
-`uint16_t PyrrhicMove` values are contained inside of `TbRootMove` structs, which are used when passing a `TbRootMoves` struct to `tb_probe_root_dtz()` or `tb_probe_root_wdl()`. Converting a PyrrhicMove to your own engine's encoding is aided with the following macros.
+`uint16_t PyrrhicMove` values are contained inside of `TbRootMove` structs, which are used when passing a `TbRootMoves` struct to `tb_probe_root_dtz()` or `tb_probe_root_wdl()`. Converting a `PyrrhicMove` to your own engine's encoding is aided with the following macros.
 
 To help convert the move encoding, the following macros exist:
 - `PYRRHIC_MOVE_TO` returns an `uint16_t` to-square
