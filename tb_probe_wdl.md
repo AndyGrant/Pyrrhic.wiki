@@ -10,7 +10,7 @@ unsigned tb_probe_wdl(
 Calling Conditions:
 - Can only be called when the most recent move was a capture or pawn push (Zeroing)
 - Can only be called when neither player has any Castling Rights remaining
-- Can only be called when the # of pieces is less than TB_LARGEST
+- Can only be called when the # of pieces is less than or equal to TB_LARGEST
 - Can be called by multiple threads at the same time safely
 
 Non-trivial Parameters:
