@@ -11,7 +11,7 @@ int tb_probe_root_wdl(
 
 Calling Conditions:
 - Can only be called when neither player has any Castling Rights remaining
-- Can only be called when the # of pieces is less than TB_LARGEST
+- Can only be called when the # of pieces is less than or equal to TB_LARGEST
 - Can only be called by one thread at a time
 
 Non-trivial Parameters:
